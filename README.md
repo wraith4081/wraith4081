@@ -1,40 +1,42 @@
-# Welcome the My Profile!
+# Hey, I'm Wraith!
+
+Software developer focused on web technologies, backend systems, and open-source software.
+
+Currently building with TypeScript, Svelte, and Rust.
+
+## Primary Stack
+<div>
+  <img width="48" src="./img/typescript.png" alt="TypeScript" />
+  <img width="48" src="./img/svelte.png" alt="Svelte" />
+  <img width="48" src="./img/rust.png" alt="Rust" />
+</div>
+
 ## Languages
-<div display="flex">
-  <img width="50" src="https://raw.githubusercontent.com/wraith4081/wraith4081/main/img/typescript.png" alt="TypeScript" />
-  <img width="50" src="https://raw.githubusercontent.com/wraith4081/wraith4081/main/img/javascript.png" alt="JavaScript" />
-  <img width="50" src="https://raw.githubusercontent.com/wraith4081/wraith4081/main/img/cpp.png" alt="C++" />
-  <img width="50" src="https://raw.githubusercontent.com/wraith4081/wraith4081/main/img/go.png" alt="GO" />
-  <img width="50" src="https://raw.githubusercontent.com/wraith4081/wraith4081/main/img/java.png" alt="Java" />
-  <img width="50" src="https://raw.githubusercontent.com/wraith4081/wraith4081/main/img/php.png" alt="PHP" />
-  <img width="50" src="https://raw.githubusercontent.com/wraith4081/wraith4081/main/img/python.png" alt="Python" />
-  <img width="50" src="https://raw.githubusercontent.com/wraith4081/wraith4081/main/img/ruby.png" alt="Ruby" />
-  <img width="50" src="https://raw.githubusercontent.com/wraith4081/wraith4081/main/img/rust.png" alt="Rust" />
-  <img width="50" src="https://raw.githubusercontent.com/wraith4081/wraith4081/main/img/scala.png" alt="Scala" />
+<div>
+  <img width="48" src="./img/typescript.png" alt="TypeScript" />
+  <img width="48" src="./img/javascript.png" alt="JavaScript" />
+  <img width="48" src="./img/rust.png" alt="Rust" />
+  <img width="48" src="./img/python.png" alt="Python" />
+  <img width="48" src="./img/go.png" alt="Go" />
+  <img width="48" src="./img/cpp.png" alt="C++" />
+  <img width="48" src="./img/java.png" alt="Java" />
+  <img width="48" src="./img/php.png" alt="PHP" />
 </div>
 
-## Frameworks
-<div display="flex">
-  <img width="50" src="https://raw.githubusercontent.com/wraith4081/wraith4081/main/img/next.png" alt="NextJS" />
-  <img width="50" src="https://raw.githubusercontent.com/wraith4081/wraith4081/main/img/nest.png" alt="NestJS" />
-  <img width="50" src="https://raw.githubusercontent.com/wraith4081/wraith4081/main/img/nuxt.png" alt="NuxtJS" />
-  <img width="50" src="https://raw.githubusercontent.com/wraith4081/wraith4081/main/img/svelte.png" alt="Svelte" />
-  <img width="50" src="https://raw.githubusercontent.com/wraith4081/wraith4081/main/img/ember.png" alt="Ember" />
-  <img width="50" src="https://raw.githubusercontent.com/wraith4081/wraith4081/main/img/angular.png" alt="AngularJS" />
-  <img width="50" src="https://raw.githubusercontent.com/wraith4081/wraith4081/main/img/express.png" alt="ExpressJS" />
-  <img width="50" src="https://raw.githubusercontent.com/wraith4081/wraith4081/main/img/laravel.png" alt="Laravel" />
-  <img width="50" src="https://raw.githubusercontent.com/wraith4081/wraith4081/main/img/rails.png" alt="Ruby on Rails" />
-  <img width="50" src="https://raw.githubusercontent.com/wraith4081/wraith4081/main/img/react.png" alt="ReactJS" />
-  <img width="50" src="https://raw.githubusercontent.com/wraith4081/wraith4081/main/img/tailwindcss.png" alt="TailwindCSS" />
+## Frameworks & Libraries
+<div>
+  <img width="48" src="./img/tailwindcss.png" alt="Tailwind CSS" />
+  <img width="48" src="./img/svelte.png" alt="Svelte" />
+  <img width="48" src="./img/next.png" alt="Next.js" />
+  <img width="48" src="./img/react.png" alt="React" />
+  <img width="48" src="./img/nest.png" alt="NestJS" />
+  <img width="48" src="./img/express.png" alt="Express.js" />
+  <img width="48" src="./img/angular.png" alt="Angular" />
+  <img width="48" src="./img/laravel.png" alt="Laravel" />
+  <img width="48" src="./img/nuxt.png" alt="Nuxt" />
 </div>
-<br>
 
-## My Links:
-[<img width="48" src="https://raw.githubusercontent.com/wraith4081/wraith4081/main/icons/globe.png" alt="Website" />](https://wraith.com.tr)
-[<img width="48" src="https://raw.githubusercontent.com/wraith4081/wraith4081/main/icons/chat.png" alt="Discord" />](https://discord.com/users/523113284853825546)
-[<img width="48" src="https://raw.githubusercontent.com/wraith4081/wraith4081/main/icons/music.png" alt="Spotify" />](https://open.spotify.com/user/31y5r7w2jlpzlitzde5ahyc7spgi)
-
-
+## Coding Activity
 
 <!--START_SECTION:waka-->
 
@@ -56,3 +58,8 @@ Java                               18 hrs 21 mins        -----------------------
 ```
 
 <!--END_SECTION:waka-->
+
+## Connect
+
+[<img width="48" src="./icons/globe.png" alt="Website" />](https://wraith.com.tr)
+[<img width="48" src="./icons/chat.png" alt="Discord" />](https://discord.com/users/523113284853825546)
