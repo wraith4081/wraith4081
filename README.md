@@ -39,20 +39,20 @@
 <!--START_SECTION:waka-->
 
 ```rust
-From: 06 June 2024 - To: 29 November 2026
+From: 06 June 2024 - To: 30 November 2026
 
-Total Time: 2,592 hrs 51 mins
+Total Time: 2,595 hrs 31 mins
 
-TypeScript                         1,511 hrs 21 mins     >>>>>>>>>>>>>>-----------   57.39 %
-Svelte                             286 hrs 35 mins       >>>----------------------   10.88 %
-Markdown                           266 hrs 19 mins       >>>----------------------   10.11 %
+TypeScript                         1,513 hrs 7 mins      >>>>>>>>>>>>>>-----------   57.40 %
+Svelte                             286 hrs 35 mins       >>>----------------------   10.87 %
+Markdown                           266 hrs 54 mins       >>>----------------------   10.12 %
 JSON                               95 hrs 51 mins        >------------------------   03.64 %
-Rust                               94 hrs 45 mins        >------------------------   03.60 %
+Rust                               94 hrs 45 mins        >------------------------   03.59 %
 Python                             50 hrs 40 mins        -------------------------   01.92 %
 Other                              40 hrs 45 mins        -------------------------   01.55 %
 JavaScript                         33 hrs 54 mins        -------------------------   01.29 %
 CSS                                24 hrs 35 mins        -------------------------   00.93 %
-Java                               18 hrs 9 mins         -------------------------   00.69 %
+Java                               18 hrs 21 mins        -------------------------   00.70 %
 ```
 
 <!--END_SECTION:waka-->
