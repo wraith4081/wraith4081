@@ -41,20 +41,20 @@ Currently building with TypeScript, Svelte, and Rust.
 <!--START_SECTION:waka-->
 
 ```rust
-From: 06 June 2024 - To: 30 November 2026
+From: 06 June 2024 - To: 01 December 2026
 
-Total Time: 2,595 hrs 31 mins
+Total Time: 2,603 hrs
 
-TypeScript                         1,513 hrs 7 mins      >>>>>>>>>>>>>>-----------   57.40 %
-Svelte                             286 hrs 35 mins       >>>----------------------   10.87 %
-Markdown                           266 hrs 54 mins       >>>----------------------   10.12 %
-JSON                               95 hrs 51 mins        >------------------------   03.64 %
-Rust                               94 hrs 45 mins        >------------------------   03.59 %
-Python                             50 hrs 40 mins        -------------------------   01.92 %
-Other                              40 hrs 45 mins        -------------------------   01.55 %
-JavaScript                         33 hrs 54 mins        -------------------------   01.29 %
+TypeScript                         1,517 hrs 18 mins     >>>>>>>>>>>>>>-----------   57.39 %
+Svelte                             287 hrs 36 mins       >>>----------------------   10.88 %
+Markdown                           268 hrs 27 mins       >>>----------------------   10.15 %
+JSON                               95 hrs 53 mins        >------------------------   03.63 %
+Rust                               94 hrs 45 mins        >------------------------   03.58 %
+Python                             51 hrs 9 mins         -------------------------   01.94 %
+Other                              40 hrs 45 mins        -------------------------   01.54 %
+JavaScript                         33 hrs 54 mins        -------------------------   01.28 %
 CSS                                24 hrs 35 mins        -------------------------   00.93 %
-Java                               18 hrs 21 mins        -------------------------   00.70 %
+Java                               18 hrs 27 mins        -------------------------   00.70 %
 ```
 
 <!--END_SECTION:waka-->
