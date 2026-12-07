@@ -41,19 +41,19 @@ Currently building with TypeScript, Svelte, and Rust.
 <!--START_SECTION:waka-->
 
 ```rust
-From: 06 June 2024 - To: 04 December 2026
+From: 06 June 2024 - To: 05 December 2026
 
-Total Time: 2,625 hrs 23 mins
+Total Time: 2,634 hrs 2 mins
 
-TypeScript                         1,528 hrs 49 mins     >>>>>>>>>>>>>>-----------   57.34 %
-Svelte                             291 hrs 23 mins       >>>----------------------   10.93 %
-Markdown                           273 hrs 59 mins       >>>----------------------   10.28 %
-JSON                               96 hrs 27 mins        >------------------------   03.62 %
-Rust                               95 hrs 21 mins        >------------------------   03.58 %
-Python                             51 hrs 20 mins        -------------------------   01.93 %
-Other                              40 hrs 47 mins        -------------------------   01.53 %
-JavaScript                         34 hrs 1 min          -------------------------   01.28 %
-CSS                                24 hrs 35 mins        -------------------------   00.92 %
+TypeScript                         1,534 hrs             >>>>>>>>>>>>>>-----------   57.35 %
+Svelte                             292 hrs 26 mins       >>>----------------------   10.93 %
+Markdown                           274 hrs 48 mins       >>>----------------------   10.27 %
+JSON                               96 hrs 33 mins        >------------------------   03.61 %
+Rust                               95 hrs 21 mins        >------------------------   03.57 %
+Python                             51 hrs 20 mins        -------------------------   01.92 %
+Other                              40 hrs 47 mins        -------------------------   01.52 %
+JavaScript                         35 hrs 2 mins         -------------------------   01.31 %
+CSS                                24 hrs 37 mins        -------------------------   00.92 %
 Java                               18 hrs 28 mins        -------------------------   00.69 %
 ```
 
