@@ -41,19 +41,19 @@ Currently building with TypeScript, Svelte, and Rust.
 <!--START_SECTION:waka-->
 
 ```rust
-From: 06 June 2024 - To: 23 December 2026
+From: 06 June 2024 - To: 24 December 2026
 
-Total Time: 2,737 hrs 39 mins
+Total Time: 2,742 hrs 32 mins
 
-TypeScript                         1,548 hrs 10 mins     >>>>>>>>>>>>>>-----------   55.69 %
-Markdown                           318 hrs 35 mins       >>>----------------------   11.46 %
-Svelte                             299 hrs               >>>----------------------   10.75 %
-Rust                               112 hrs 22 mins       >------------------------   04.04 %
-JSON                               100 hrs 1 min         >------------------------   03.60 %
-Python                             54 hrs 54 mins        -------------------------   01.97 %
-Other                              42 hrs 34 mins        -------------------------   01.53 %
+TypeScript                         1,549 hrs 10 mins     >>>>>>>>>>>>>>-----------   55.61 %
+Markdown                           320 hrs 6 mins        >>>----------------------   11.49 %
+Svelte                             299 hrs               >>>----------------------   10.73 %
+Rust                               112 hrs 31 mins       >------------------------   04.04 %
+JSON                               100 hrs 10 mins       >------------------------   03.60 %
+Python                             55 hrs 1 min          -------------------------   01.98 %
+Other                              43 hrs 14 mins        -------------------------   01.55 %
 JavaScript                         35 hrs 23 mins        -------------------------   01.27 %
-Java                               26 hrs 34 mins        -------------------------   00.96 %
+Java                               27 hrs 49 mins        -------------------------   01.00 %
 CSS                                25 hrs 20 mins        -------------------------   00.91 %
 ```
 
